@@ -1,0 +1,9 @@
+.appointment-slot-editor .slot-duration-input { max-width: 180px; }
+.appointment-slot-editor .slot-week-table { min-width: 1080px; margin-top: 1.25rem; }
+.appointment-slot-editor .slot-week-table th { white-space: nowrap; }
+.appointment-slot-editor .slot-week-table input[type="time"] { min-width: 115px; }
+.appointment-slot-editor .slot-time-cell,
+.appointment-slot-editor .slot-row-actions { display: flex; align-items: center; gap: .4rem; }
+.appointment-slot-editor .slot-all-days { display: flex; flex-direction: column; align-items: center; gap: .25rem; white-space: nowrap; margin: 0; font-size: .7rem; }
+.appointment-slot-editor .slot-all-days input { flex-shrink: 0; margin: 0; }
+.appointment-slot-editor .slot-minus { flex-shrink: 0; padding: .15rem .4rem; line-height: 1.25; }

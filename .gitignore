@@ -1,0 +1,14 @@
+node_modules
+
+# Local and generated files
+node_modules/
+/build/
+/tmp/
+/.codex/
+coverage/
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
